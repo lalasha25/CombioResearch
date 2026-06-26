@@ -1,0 +1,5 @@
+.vscode/
+*.fa
+variant_summary.txt
+__pycache__/
+*.pyc
